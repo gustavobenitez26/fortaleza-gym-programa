@@ -1,6 +1,6 @@
 {
- "version": "1.1.0",
+ "version": "1.2.0",
  "archivo": "FortalezaGym-instalador.exe",
- "sha256": "62ee76ea7a16a2827b6bf280364666e31da86d345de7ad89536b3308788e1bf4",
- "notas": "Primera versión con instalador"
+ "sha256": "bcc5e9d9322271f260b3db0113fde5de79f58e53db0b97faed65c8bf8624d0a3",
+ "notas": "Pantallas renovadas. Copia de seguridad automática en un pendrive o en la nube. Traer socios de una planilla de Excel. Visitas y cumpleaños. Aviso si alguien entra dos veces en el día. Correcciones de seguridad y de reportes."
 }
