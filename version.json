@@ -1,6 +1,6 @@
 {
- "version": "1.3.0",
+ "version": "1.3.1",
  "archivo": "FortalezaGym-instalador.exe",
- "sha256": "18623b3f4cf2f62ed33345581c21d722a7e42edcffc384e0bc6bf6aa3263eab8",
- "notas": "Permisos por usuario: elegí qué puede hacer cada persona, con cuatro puestos ya preparados."
+ "sha256": "c569083f2576be426a49d432a9ff572bcb48030f65d2bca70d8f36d6412bf15d",
+ "notas": "Lector de huella: si deja de leer se vuelve a conectar solo, y en Configuración se ve el último dedo leído."
 }
