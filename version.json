@@ -1,6 +1,6 @@
 {
- "version": "1.3.1",
+ "version": "1.3.2",
  "archivo": "FortalezaGym-instalador.exe",
- "sha256": "c569083f2576be426a49d432a9ff572bcb48030f65d2bca70d8f36d6412bf15d",
- "notas": "Lector de huella: si deja de leer se vuelve a conectar solo, y en Configuración se ve el último dedo leído."
+ "sha256": "408abca0b36ad669ec2a69e5ca6c3184207a4659240ce28de4ee7fd7a3eb03e0",
+ "notas": "La huella se reconoce más rápido, y avisa si el dedo se apoyó mal."
 }
